@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on Sazanka Henig Solusi.<br>I interested with full-stack development, backend especially.<br>I want to make my github as my portofolio project so the world can see what i build
+I'm currently working on Sazanka Henig Solusi as full-stack developer.<br>I interested with full-stack development, backend especially.<br>I want to make my github as my portofolio project so the world can see what i build
 
 
 ## 🌐 Socials:
